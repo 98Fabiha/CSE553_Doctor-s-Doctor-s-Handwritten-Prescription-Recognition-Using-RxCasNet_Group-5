@@ -25,7 +25,7 @@ Twelve offline augmentation techniques, including rotation, flips, blur, noise a
 |---|---|---|
 | ResNet50V2 | Baseline | 224 × 224 |
 | Swin Transformer | Comparison | 224 × 224 |
-| **RxCasNet** | **Proposed** | 128 × 256 |
+| **RxCasNet** | **Proposed** | 224 × 224 |
 
 **RxCasNet settings**
 
