@@ -1,9 +1,4 @@
-Files
-
-File
-# Doctor's Handwritten Prescription Recognition Using RxCasNet
-
-**A Cascaded Lightweight Network with Adaptive Attention**
+# Doctor's Handwritten Prescription Recognition Using RxCasNet:A Cascaded Lightweight Network with Adaptive Attention**
 
 CSE553, North South University, Group 5
 
